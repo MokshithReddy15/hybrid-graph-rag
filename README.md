@@ -1,10 +1,10 @@
-# Folio Workspace
+# Hybrid Graph RAG (Folio Workspace)
 
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">
-  <a href="https://github.com/MokshithReddy15/folio-workspace/actions/workflows/ci.yml">
-    <img src="https://github.com/MokshithReddy15/folio-workspace/actions/workflows/ci.yml/badge.svg" alt="CI Status">
+  <a href="https://github.com/MokshithReddy15/hybrid-graph-rag/actions/workflows/ci.yml">
+    <img src="https://github.com/MokshithReddy15/hybrid-graph-rag/actions/workflows/ci.yml/badge.svg" alt="CI Status">
   </a>
   <img src="https://img.shields.io/badge/status-Early%20Alpha-orange" alt="Status: Early Alpha">
 </p>
@@ -66,8 +66,8 @@ Double-click **`Open_Folio.cmd`** (or **`Open_Folio_Settings.cmd`** to open dire
 Run **`./open_folio.sh`** on Linux/macOS (or double-click **`Open_Folio.command`** on macOS), or use `launch_folio.py` directly (`python launch_folio.py --port 7864 --no-browser` or `python launch_folio.py --diagnostics` for OCR engine status):
 
 ```bash
-git clone https://github.com/MokshithReddy15/folio-workspace.git
-cd folio-workspace
+git clone https://github.com/MokshithReddy15/hybrid-graph-rag.git
+cd hybrid-graph-rag
 python3 -m venv .venv
 source .venv/bin/activate        # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
