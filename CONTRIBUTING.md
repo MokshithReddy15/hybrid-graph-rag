@@ -1,12 +1,12 @@
-# Contributing to Folio Workspace
+# Contributing to Hybrid Graph RAG (Folio Workspace)
 
 Thanks for helping harden Folio! Pull requests — including **AI-assisted PRs** — are welcome, as long as you personally run the app, verify the behavior, and include unit tests.
 
 ## 1. Local `.venv` Setup & Test Commands
 
 ```bash
-git clone https://github.com/MokshithReddy15/folio-workspace.git
-cd folio-workspace
+git clone https://github.com/MokshithReddy15/hybrid-graph-rag.git
+cd hybrid-graph-rag
 python3 -m venv .venv
 source .venv/bin/activate        # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt

@@ -14,4 +14,4 @@ Folio `v0.1.0-alpha` is designed as a **single-user local loopback application**
 - **Sent Externally (Only When Configured):** When `ATLAS_CHAT_PROVIDER` is set to `openrouter` or `openai` (and `mode != general` for RAG), the user's question, retrieved source excerpts, filenames, locations, and workspace rules are sent to the configured provider endpoint. In **`off`** mode, zero outbound network requests occur.
 
 ## Reporting a Vulnerability
-Please **do not** open a public GitHub issue for security vulnerabilities. Instead, report privately via GitHub Security Advisories (`https://github.com/MokshithReddy15/folio-workspace/security/advisories/new`) with reproduction steps and affected file paths.
+Please **do not** open a public GitHub issue for security vulnerabilities. Instead, report privately via GitHub Security Advisories (`https://github.com/MokshithReddy15/hybrid-graph-rag/security/advisories/new`) with reproduction steps and affected file paths.
